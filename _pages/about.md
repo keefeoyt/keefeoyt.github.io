@@ -28,6 +28,6 @@ Hi there, I'm Keefe! I'm currently an undergraduate student at **Nanyang Technol
 
 My previous experience include past internships done at **Obayashi Singapore**, **Land Transport Authority (LTA)**, and the **Earth Observatory of Singapore (EOS)**, where I gained design, site, and research exposure.
 
-In school, I serve as the 36th Vice-President (External) of the **NTU Civil and Environmental (CEE) Club** for Academic Year 26/27, and was previously the 35th Assistant Welfare Director of the **NTU CEE Club** for Academic Year 25/26.
+In NTU, I serve as the 36th Vice-President (External) of the **NTU Civil and Environmental (CEE) Club** for Academic Year 26/27, and was previously the 35th Assistant Welfare Director for Academic Year 25/26.
 
 **Quick Links:** [View Research](/research/) · [Engineering Projects](/projects/) · [Experience](/experience/) · [Download CV](/assets/pdf/cv.pdf)
