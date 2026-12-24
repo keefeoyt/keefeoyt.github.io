@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "NTU × Hilti Singapore (veNTUre)"
-description: Two-month industry study on Passive Fire Protection systems and market strategy.
+title: "veNTUre 2026 - NTU x Hilti Singapore"
+description: 2 month industry study on Passive Fire Protection systems and market strategy.
 img: assets/img/projects_hiltiventure2026.jpg
 date: 2026-03-20
 permalink: /projects/hilti-venture-2026/
