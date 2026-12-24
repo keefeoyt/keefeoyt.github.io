@@ -18,5 +18,5 @@ nav_order: 6
 *Looking for more context behind these highlights? Browse my [Experience](/experience/) and [Projects](/projects/) pages.*
 
 <object data="/assets/pdf/keefe_ong_resume.pdf" type="application/pdf" width="100%" height="1000" style="border: 1px solid var(--global-divider-color); border-radius: 6px;">
-  <p class="mt-3">Unfortunately, your browser is unable to display embedded PDFs inline. <a href="/assets/pdf/keefe_ong_resume.pdf" target="_blank" rel="noopener noreferrer">Open my resume directly</a> or use the <strong>Download PDF</strong> button above.</p>
+  <p class="mt-3">Unfortunately, your browser is unable to display embedded PDFs inline. Open my resume directly <a href="/assets/pdf/keefe_ong_resume.pdf" target="_blank" rel="noopener noreferrer">here</a> or use the <strong>Download PDF</strong> button above.</p>
 </object>
