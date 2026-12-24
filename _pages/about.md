@@ -7,7 +7,7 @@ subtitle: NTU Civil Engineering · NTU CEE Club Vice-President (External)
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: true # crops the image to make it circular
   more_info: >
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
@@ -30,4 +30,4 @@ My previous experience include past internships done at **Obayashi Singapore**, 
 
 In NTU, I serve as the 36th Vice-President (External) of the **NTU Civil and Environmental (CEE) Club** for Academic Year 26/27, and was previously the 35th Assistant Welfare Director for Academic Year 25/26.
 
-**Quick Links:** [View Research](/research/) · [Engineering Projects](/projects/) · [Experience](/experience/) · [Download CV](/assets/pdf/cv.pdf)
+**Quick Links:** [Projects](/projects/) · [Experience](/experience/)
