@@ -10,7 +10,7 @@ horizontal: false
 
 <!-- pages/projects.md -->
 <div class="projects">
-  {% assign sorted_projects = site.projects | sort: "importance" %}
+  {% assign sorted_projects = site.projects | sort: "date" | reverse %}
   {% if page.horizontal %}
     <div class="container">
       <div class="row row-cols-1 row-cols-md-2">
