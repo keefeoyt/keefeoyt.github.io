@@ -1,5 +1,5 @@
 ---
-layout: About
+layout: about
 title: About
 permalink: /
 subtitle: NTU Civil Engineering · NTU CEE Club Vice-President (External)
