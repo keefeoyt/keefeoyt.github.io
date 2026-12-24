@@ -7,7 +7,7 @@ nav: true
 nav_order: 4
 ---
 
-> **Looking for a printable summary?** [Download my full CV in a PDF here](/assets/pdf/cv.pdf)
+> ***Looking for a printable summary?** Download my full resume [here](/assets/pdf/keefe_ong_resume.pdf)*
 
 ---
 
