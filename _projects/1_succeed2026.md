@@ -2,7 +2,7 @@
 layout: page
 title: "SUCCEED 2026 - Floating Tower Challenge"
 description: Company Choice Award winner in a structural and hydrodynamic loading competition.
-img: assets/img/project_succeed2026.jpg
+img: assets/img/projects_succeed2026.jpg
 importance: 2
 ---
 
@@ -18,7 +18,7 @@ SUCCEED 2026 was held at NTU on 7 Feb 2026, where my team designed and tested a 
   <div class="col-sm-8 mt-3 mt-md-0 mx-auto">
     <img src="/assets/img/projects_succeed2026.jpg" alt="SUCCEED 2026 Floating Tower competition" class="img-fluid rounded z-depth-1" />
     <div class="caption">
-      Team CLOser Together, awarded Company Choice Award by Surbana Jurong at SUCCEED 2027.
+      Team CLOser Together, awarded Company Choice Award by Surbana Jurong at SUCCEED 2026.
     </div>
   </div>
 </div>
