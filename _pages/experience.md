@@ -12,7 +12,7 @@ nav_order: 4
 ---
 
 ### Design Engineer Intern, *Changi Airport Terminal 5 Substructure, Singapore*
-**Obayashi Singapore** | *May 2026 – Jul 2026*
+**Obayashi Singapore Pte Ltd** | *May 2026 – Jul 2026*
 * Compiled weekly geotechnical summaries, facilitating technical assessments of localised slope stability by engineering consultants based on 37 groundwater standpipes and 93 piezometers
 * Quantified differential soil settlement utilising internal and external field measurements of 8 steel pipe piles
 * Evaluated pile depth sufficiency for 14 bored piles, utilising Excel models to calculate capacity requirements against actual site investigation metrics
