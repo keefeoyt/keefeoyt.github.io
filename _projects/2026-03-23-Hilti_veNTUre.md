@@ -8,16 +8,6 @@ permalink: /projects/succeed-2026/
 importance: 2
 ---
 
----
-layout: page
-title: "NTU × Hilti Singapore (veNTUre)"
-description: Two-month industry-sponsored industry study on Passive Fire Protection systems and market strategy.
-img: assets/img/projects_hiltiventure2026.jpg
-date: 2026-03-20
-permalink: /projects/hilti-venture-2026/
-importance: 1
----
-
 A two-month industry-sponsored engineering and strategy project completed in March 2026 in collaboration with **Hilti Singapore** through NTU's *veNTUre* programme.
 
 **Overall**
