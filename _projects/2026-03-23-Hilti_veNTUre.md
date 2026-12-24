@@ -1,8 +1,20 @@
 ---
 layout: page
+title: "SUCCEED 2026 - Floating Tower Challenge"
+description: Company Choice Award winner in a structural and hydrodynamic loading competition.
+img: assets/img/projects_succeed2026.jpg
+date: 2026-02-07
+permalink: /projects/succeed-2026/
+importance: 2
+---
+
+---
+layout: page
 title: "NTU × Hilti Singapore (veNTUre)"
 description: Two-month industry-sponsored industry study on Passive Fire Protection systems and market strategy.
 img: assets/img/projects_hiltiventure2026.jpg
+date: 2026-03-20
+permalink: /projects/hilti-venture-2026/
 importance: 1
 ---
 
