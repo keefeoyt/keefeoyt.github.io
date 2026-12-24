@@ -1,6 +1,6 @@
 ---
-layout: about
-title: about
+layout: About
+title: About
 permalink: /
 subtitle: NTU Civil Engineering · NTU CEE Club Vice-President (External)
 
@@ -24,10 +24,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi there, I'm Keefe! I'm currently an undergraduate student at **Nanyang Technological University (NTU)**, with an expected graduation in Aug 2028. My work interests sit at the intersection of soil behaviour, underground infrastructure design, and practical engineering tools.
+Hi there, I'm Keefe! I'm currently an undergraduate student at **Nanyang Technological University (NTU) Singapore**, with an expected graduation in Aug 2028. My work interests sit at the intersection of soil behaviour, underground infrastructure design, and practical engineering tools.
 
 My previous experience include past internships done at **Obayashi Singapore**, **Land Transport Authority (LTA)**, and the **Earth Observatory of Singapore (EOS)**, where I gained design, site, and research exposure.
 
 In NTU, I serve as the 36th Vice-President (External) of the **NTU Civil and Environmental (CEE) Club** for Academic Year 26/27, and was previously the 35th Assistant Welfare Director for Academic Year 25/26.
 
-**Quick Links:** [Projects](/projects/) · [Experience](/experience/)
+**Quick Links:** [Projects](/projects/) · [Experience](/experience/) · [Leadership](/leadership/)
