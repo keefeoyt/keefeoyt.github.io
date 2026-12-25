@@ -2,7 +2,7 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: Selected civil engineering competitions and industry projects.
+description: Selected engineering competitions, industry collaborations, and personal projects.
 nav: true
 nav_order: 3
 horizontal: false
