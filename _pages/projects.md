@@ -8,7 +8,6 @@ nav_order: 3
 horizontal: false
 ---
 
-<!-- pages/projects.md -->
 <div class="projects">
   {% assign sorted_projects = site.projects | sort: "date" | reverse %}
     <div class="container">
