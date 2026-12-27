@@ -14,7 +14,7 @@ A two-month industry-sponsored engineering and strategy project completed in Mar
 **Overall**
 * **Scope:** Conducted a structured market study and commercial assessment focused on **Passive Fire Protection** systems in the built environment.
 * **Approach:** Synthesised technical fire-protection requirements with stakeholder perspectives to frame practical market and adoption recommendations.
-* **Outcome:** Delivered final recommendations to Hilti Singapore project sponsors in March 2026, bridging civil engineering fundamentals with business strategy.
+* **Outcome:** Delivered final recommendations to Hilti Singapore in March 2026, bridging civil engineering fundamentals with business strategy.
 
 **Personal Contributions**
 * Led end-to-end market analysis and proposal development for a confidential, highly regulated critical infrastructure sector, identifying key vulnerabilities and workflow gaps in current practices
