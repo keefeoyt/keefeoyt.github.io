@@ -2,13 +2,14 @@
 layout: page
 title: "veNTUre 2026 - NTU x Hilti Singapore"
 description: 2 month industry study on Passive Fire Protection systems and market strategy.
-img: assets/img/projects_hiltiventure2026.jpg
+img: assets/img/projects_hiltiventure2026.png
 date: 2026-03-20
 permalink: /projects/hilti-venture-2026/
-importance: 1
 ---
 
-A two-month industry-sponsored engineering and strategy project completed in March 2026 in collaboration with **Hilti Singapore** through NTU's *veNTUre* programme.
+A two-month industry-sponsored engineering and strategy project completed in March 2026 in collaboration with **Hilti Singapore** through NTU's **veNTUre** programme.
+
+>*veNTUre is CAO’s short-term ‘live’ industry project programme. It provides organisations with an avenue to engage and mentor teams of self-directed students to provide digital and data solutions to businesses.*
 
 **Overall**
 * **Scope:** Conducted a structured market study and commercial assessment focused on **Passive Fire Protection** systems in the built environment.
@@ -26,7 +27,7 @@ A two-month industry-sponsored engineering and strategy project completed in Mar
   <div class="col-sm-8 mt-3 mt-md-0 mx-auto">
     <img src="/assets/img/projects_hiltiventure2026.png" alt="NTU x Hilti Singapore veNTUre project presentation" class="img-fluid rounded z-depth-1" />
     <div class="caption">
-      NTU x Hilti Singapore veNTUre Project Group
+      <em>NTU x Hilti Singapore veNTUre Project Group</em>
     </div>
   </div>
 </div>
@@ -39,4 +40,4 @@ A two-month industry-sponsored engineering and strategy project completed in Mar
   <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7441052893341900801?collapsed=1" height="626" width="504" frameborder="0" allowfullscreen="" title="Embedded post"></iframe>
 </div>
 
-[View original post on LinkedIn](https://lnkd.in/p/gjPSqjpX){:target="_blank"}
+*[View my original post on LinkedIn here]*(https://lnkd.in/p/gjPSqjpX){:target="_blank"}
