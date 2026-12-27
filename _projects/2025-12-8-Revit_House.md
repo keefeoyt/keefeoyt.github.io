@@ -5,7 +5,6 @@ description: Two-storey residential BIM model featuring a cantilevered balcony a
 img: assets/img/projects_revit_personal_project_house.jpg
 date: 2025-12-08
 permalink: /projects/revit-house-2025/
-importance: 30
 ---
 
 A BIM exploration project completed in December 2025, modelling a **two-storey residential house** from reference drawings in Autodesk's Revit software to build fluency across architectural modelling, spatial coordination, and visual presentation.
