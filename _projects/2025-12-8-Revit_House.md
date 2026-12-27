@@ -10,9 +10,9 @@ importance: 30
 
 A BIM exploration project completed in December 2025, modelling a **two-storey residential house** from reference drawings in Autodesk's Revit software to build fluency across architectural modelling, spatial coordination, and visual presentation.
 
-* **Key architectural feature:** Modelled the full two-storey layout including a *cantilevered balcony*, checking alignment and proportions across levels from reference plans.
-* **Daylighting consideration:** Positioned windows thoughtfully around the envelope to account for *sunlight path* and *interior lighting distribution* throughout the house.
-* **Presentation outputs:** Produced and rendered *two 3D views* and *two plan views* to communicate both external form and internal spatial arrangement.
+* **Key architectural feature:** Modelled the full two-storey layout including a **cantilevered balcony**, checking alignment and proportions across levels from reference plans.
+* **Daylighting consideration:** Positioned windows thoughtfully around the envelope to account for **sunlight path** and **interior lighting distribution** throughout the house.
+* **Presentation outputs:** Produced and rendered **two 3D views** and **two plan views** to communicate both external form and internal spatial arrangement.
 
 <div class="row mt-3">
   <div class="col-sm-10 mt-3 mt-md-0 mx-auto">
