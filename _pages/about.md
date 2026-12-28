@@ -26,7 +26,7 @@ latest_posts:
 
 Hi there, I'm Keefe! I'm currently an undergraduate student at **Nanyang Technological University (NTU) Singapore**, with an expected graduation in Aug 2028. My work interests sit at the intersection of soil behaviour, underground infrastructure design, and practical engineering tools.
 
-My previous experience include past internships done at **Obayashi Singapore**, **Land Transport Authority (LTA)**, and the **Earth Observatory of Singapore (EOS)**, where I gained design, site, and research exposure respectively.
+My previous experience include past internships at **Obayashi Singapore**, **Land Transport Authority (LTA) Singapore**, and the **Earth Observatory of Singapore (EOS)**, where I gained design, site, and research exposure respectively.
 
 In school, I currently serve as the 36th Vice-President (External) of the **NTU Civil and Environmental (CEE) Club** for Academic Year 26/27, and was previously the 35th Assistant Welfare Director.
 
