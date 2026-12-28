@@ -43,5 +43,3 @@ nav_order: 5
       Presentation of Appreciation Plaque and Certificate from NTU CEE Chair, Prof. Lim Teik Thye.
   </div>
 </div>
-
----
